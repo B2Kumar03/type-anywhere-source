@@ -1,0 +1,106 @@
+/* ─── Type Anywhere · BlueHour Design Tokens ────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Brand palette */
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --blue-500: #3b82f6;
+  --blue-100: #dbeafe;
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-400: #94a3b8;
+  --slate-500: #64748b;
+  --slate-700: #334155;
+  --slate-800: #1e293b;
+  --slate-900: #0f172a;
+  --green-500: #22c55e;
+  --amber-500: #f59e0b;
+  --red-500: #ef4444;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+
+  --tracking-tight: -0.025em;
+  --tracking-normal: -0.011em;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.06em;
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+
+  --transition-fast: 0.12s ease;
+  --transition-base: 0.18s ease;
+
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--primary);
+}
+
+/* Dark theme */
+.ta-theme-dark,
+.popup-root,
+.options-root {
+  --bg: var(--slate-900);
+  --bg-elevated: var(--slate-800);
+  --surface: var(--slate-800);
+  --surface-hover: #273449;
+  --border: var(--slate-700);
+  --border-subtle: rgba(51, 65, 85, 0.6);
+  --text: var(--slate-50);
+  --text-secondary: var(--slate-400);
+  --text-muted: var(--slate-500);
+  --primary: var(--blue-500);
+  --primary-hover: var(--blue-600);
+  --primary-active: var(--blue-700);
+  --primary-light: rgba(219, 234, 254, 0.1);
+  --accent: var(--blue-500);
+  --accent-hover: var(--blue-600);
+  --accent-active: var(--blue-700);
+  --accent-muted: rgba(59, 130, 246, 0.14);
+  --accent-subtle: rgba(59, 130, 246, 0.08);
+  --success: var(--green-500);
+  --success-muted: rgba(34, 197, 94, 0.12);
+  --warning: var(--amber-500);
+  --error: var(--red-500);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.18);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.12), 0 0 0 1px var(--border-subtle);
+}
+
+/* Light theme — BlueHour primary experience */
+.ta-theme-light,
+.popup-root.light,
+.options-root.light {
+  --bg: var(--slate-50);
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-hover: var(--slate-100);
+  --border: var(--slate-200);
+  --border-subtle: var(--slate-200);
+  --text: var(--slate-900);
+  --text-secondary: var(--slate-500);
+  --text-muted: var(--slate-500);
+  --primary: var(--blue-600);
+  --primary-hover: var(--blue-700);
+  --primary-active: #1e40af;
+  --primary-light: var(--blue-100);
+  --accent: var(--blue-500);
+  --accent-hover: var(--blue-600);
+  --accent-active: var(--blue-700);
+  --accent-muted: rgba(37, 99, 235, 0.08);
+  --accent-subtle: rgba(37, 99, 235, 0.04);
+  --success: var(--green-500);
+  --success-muted: rgba(34, 197, 94, 0.1);
+  --warning: var(--amber-500);
+  --error: var(--red-500);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 0 0 1px var(--border);
+}
